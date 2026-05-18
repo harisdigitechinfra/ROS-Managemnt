@@ -1,4 +1,4 @@
-# flutter_application_2
+# Restauraunt Management System
 
 A new Flutter project.
 
